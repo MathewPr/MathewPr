@@ -8,7 +8,7 @@
 
 ### About
 
-Frontend developer focused on building modern, type-safe web interfaces with **TypeScript**, **React**, and **Next.js**. Passionate about web engineering end to end and growing toward **full-stack development**.
+Frontend developer building web interfaces with **React**, **Next.js**, and **TypeScript**. Currently focused on frontend architecture and gradually expanding into backend and full-stack development.
 
 ---
 
